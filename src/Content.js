@@ -28,3 +28,22 @@ export const ourData = [
         },
     },
 ];
+
+export const navData = [
+    {
+    title: "Home",
+    href: "#home"
+    },
+    {
+    title: "Products",
+    href: "#products"
+    },
+    {
+    title: "About",
+    href: "#about"
+    },
+    {
+    title: "Contact",
+    href: "#contact"
+    }
+];
